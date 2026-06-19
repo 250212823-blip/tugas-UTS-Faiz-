@@ -1,0 +1,195 @@
+<!-- Menentukan jenis dokumen sebagai HTML5 -->
+<!DOCTYPE html>
+<!-- Membuka tag html dengan pengaturan bahasa Indonesia dan tinggi penuh -->
+<html lang="id" class="h-100">
+<!-- Bagian head untuk menyimpan metadata, judul, dan link eksternal -->
+<head>
+  <!-- Menentukan encoding karakter dokumen menggunakan UTF-8 -->
+  <meta charset="UTF-8">
+  <!-- Mengatur viewport agar tampilan website responsif di semua ukuran layar -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Menentukan judul halaman pada tab browser -->
+  <title>Tom Carwash - Layanan HTML5</title>
+  <!-- Menghubungkan CSS Bootstrap 5.3.3 via CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Mengambil font 'Outfit' dari Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Menghubungkan file CSS eksternal custom (style.css) -->
+  <link rel="stylesheet" href="style.css">
+<!-- Menutup bagian head -->
+</head>
+<!-- Membuka body dengan layout flexbox vertikal, tinggi 100%, padding atas 100px, dan background gelap -->
+<body class="d-flex flex-column h-100" style="padding-top: 100px; background-color: #0d1b2e;">
+
+  <!-- Membuka elemen header untuk area navigasi -->
+  <header>
+  <!-- Navigasi melayang (fixed-top) dengan efek blur transparan dan border bawah tipis -->
+  <nav class="navbar navbar-expand-md navbar-dark fixed-top py-3" style="background-color: rgba(10, 22, 40, 0.85); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.05);">
+    <!-- Container untuk menjaga konten navigasi tetap di area tengah -->
+    <div class="container">
+      <!-- Link brand logo dan nama toko, mengarah ke index.html, teks tebal dengan jarak (gap-2) -->
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <!-- Wrapper berbentuk kotak melengkung (rounded-3) untuk foto logo -->
+        <div class="d-flex align-items-center justify-content-center rounded-3 overflow-hidden" style="width: 40px; height: 40px;">
+          <!-- Menampilkan foto mobil sebagai logo agar memenuhi kotak secara proporsional -->
+          <img src="foto/foto mobil.jpg" alt="Logo Tom Carwash" class="w-100 h-100 object-fit-cover">
+        <!-- Menutup wrapper foto logo -->
+        </div>
+        <!-- Teks nama brand Tom Carwash -->
+        <span>Tom Carwash</span>
+      <!-- Menutup link brand -->
+      </a>
+      <!-- Tombol hamburger menu yang muncul saat layar dibuka di perangkat mobile/kecil -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <!-- Ikon garis tiga bawaan Bootstrap -->
+        <span class="navbar-toggler-icon"></span>
+      <!-- Menutup tombol hamburger menu -->
+      </button>
+      <!-- Konten navigasi yang bisa disembunyikan/muncul (collapse) pada layar mobile -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <!-- Daftar link menu navigasi, rata kanan (ms-auto), jarak antar menu (gap-3), teks rata tengah -->
+        <ul class="navbar-nav ms-auto gap-3 text-center align-items-center">
+          <!-- Item menu Beranda dengan warna teks putih transparan (text-white-50) -->
+          <li class="nav-item"><a class="nav-link text-white-50" href="index.html">Beranda</a></li>
+          <!-- Item menu Layanan yang sedang aktif (active), warna putih tegas dan semi-bold -->
+          <li class="nav-item"><a class="nav-link text-white fw-semibold active" aria-current="page" href="layanan.html">Layanan</a></li>
+          <!-- Item menu Harga dengan warna teks putih transparan -->
+          <li class="nav-item"><a class="nav-link text-white-50" href="harga.html">Harga</a></li>
+          <!-- Item menu Kontak dengan warna teks putih transparan -->
+          <li class="nav-item"><a class="nav-link text-white-50" href="kontak.html">Kontak</a></li>
+          <!-- Item menu khusus dengan margin kiri tambahan (ms-md-2) pada layar medium/desktop -->
+          <li class="nav-item ms-md-2">
+            <!-- Tombol berbentuk kapsul (rounded-pill), teks tebal, warna biru cerah ke kebiruan gelap -->
+            <a class="btn rounded-pill fw-bold px-4" href="kontak.html" style="background-color: #38b6ff; color: #0a1628;">Booking Sekarang</a>
+          <!-- Menutup item menu tombol booking -->
+          </li>
+        <!-- Menutup daftar link menu -->
+        </ul>
+      <!-- Menutup pembungkus collapse menu -->
+      </div>
+    <!-- Menutup container navigasi -->
+    </div>
+  <!-- Menutup tag nav -->
+  </nav>
+<!-- Menutup tag header -->
+</header>
+  <!-- Membuka area utama (main) halaman dengan kelas flex-shrink-0 agar layout footer pas -->
+  <main class="flex-shrink-0">
+  <!-- Section khusus untuk menampilkan daftar Layanan dengan padding vertikal (py-5) -->
+  <section class="py-5">
+    <!-- Container untuk membungkus grid kartu layanan -->
+    <div class="container">
+      <!-- Area judul section dengan teks rata tengah dan margin bawah (mb-5) -->
+      <div class="text-center mb-5">
+        <!-- Judul utama berukuran display-6 dan tebal (fw-bold) -->
+        <h2 class="display-6 fw-bold mb-2">Layanan Kami</h2>
+        <!-- Deskripsi singkat di bawah judul dengan warna teks putih pudar -->
+        <p class="text-white-50">Pilihan paket cuci terbaik untuk kendaraan kesayangan Anda</p>
+      <!-- Menutup area judul section -->
+      </div>
+      <!-- Baris (row) grid Bootstrap dengan jarak antar kartu (g-4) dan posisi rata tengah -->
+      <div class="row g-4 justify-content-center">
+         
+        <!-- Kolom kartu pertama (lebar 4 dari 12 kolom pada layar medium ke atas) -->
+        <div class="col-md-4">
+          <!-- Kartu artikel dengan class hover custom, tinggi penuh, padding dalam, sudut melengkung, teks putih -->
+          <article class="card card-hover h-100 p-4 rounded-4 text-white">
+            <!-- Wadah ikon melengkung, rata tengah, border biru transparan tipis -->
+            <div class="d-flex align-items-center justify-content-center rounded-3 mb-4 overflow-hidden" style="width: 55px; height: 55px; border: 1px solid rgba(56,182,255,0.3);">
+              <!-- Gambar ikon air hitam untuk layanan cuci reguler -->
+              <img src="foto/air hitam.png" alt="Ikon Cuci Reguler" class="w-100 h-100 object-fit-cover">
+            <!-- Menutup wadah ikon -->
+            </div>
+            <!-- Nama judul paket layanan berukuran h5 dan teks tebal -->
+            <h3 class="h5 fw-bold mb-3">Cuci Reguler</h3>
+            <!-- Deskripsi detail paket layanan cuci reguler dengan font kecil dan tanpa margin bawah -->
+            <p class="text-white-50 small mb-0">Cuci eksterior lengkap dengan sabun premium dan pengeringan microfiber.</p>
+          <!-- Menutup artikel kartu pertama -->
+          </article>
+        <!-- Menutup kolom pertama -->
+        </div>
+
+        <!-- Kolom kartu kedua (Layanan Cuci Premium) -->
+        <div class="col-md-4">
+          <!-- Kartu dengan posisi relatif agar badge di dalamnya bisa diatur posisinya secara absolut -->
+          <article class="card card-hover h-100 p-4 rounded-4 position-relative text-white" style="border-color: rgba(56,182,255,0.3);">
+            <!-- Badge/Label penanda "POPULER" berbentuk kapsul di pojok kanan atas kartu -->
+            <span class="position-absolute top-0 end-0 m-3 badge rounded-pill bg-info text-dark fw-bold px-3 py-2" style="font-size: 0.7rem;">POPULER</span>
+            <!-- Wadah ikon dengan ukuran dan desain yang sama seperti kartu sebelumnya -->
+            <div class="d-flex align-items-center justify-content-center rounded-3 mb-4 overflow-hidden" style="width: 55px; height: 55px; border: 1px solid rgba(56,182,255,0.3);">
+              <!-- Gambar ikon air hitam untuk layanan cuci premium -->
+              <img src="foto/air hitam.png" alt="Ikon Cuci Premium" class="w-100 h-100 object-fit-cover">
+            <!-- Menutup wadah ikon -->
+            </div>
+            <!-- Nama judul paket layanan premium -->
+            <h3 class="h5 fw-bold mb-3">Cuci Premium</h3>
+            <!-- Deskripsi detail paket layanan cuci premium -->
+            <p class="text-white-50 small mb-0">Interior & eksterior, vacuum, semir ban, pewangi, dan lap dashboard.</p>
+          <!-- Menutup artikel kartu kedua -->
+          </article>
+        <!-- Menutup kolom kedua -->
+        </div>
+
+        <!-- Kolom kartu ketiga (Layanan Detailing) -->
+        <div class="col-md-4">
+          <!-- Kartu artikel dengan class hover custom, tinggi penuh, sudut melengkung, teks putih -->
+          <article class="card card-hover h-100 p-4 rounded-4 text-white">
+            <!-- Wadah ikon dengan layout flex rata tengah dan border biru transparan -->
+            <div class="d-flex align-items-center justify-content-center rounded-3 mb-4 overflow-hidden" style="width: 55px; height: 55px; border: 1px solid rgba(56,182,255,0.3);">
+              <!-- Gambar ikon air hitam untuk layanan detailing -->
+              <img src="foto/air hitam.png" alt="Ikon Detailing" class="w-100 h-100 object-fit-cover">
+            <!-- Menutup wadah ikon -->
+            </div>
+            <!-- Nama judul paket layanan detailing -->
+            <h3 class="h5 fw-bold mb-3">Detailing</h3>
+            <!-- Deskripsi detail paket layanan detailing -->
+            <p class="text-white-50 small mb-0">Perawatan total: poles body, coating nano, deep clean interior, engine wash.</p>
+          <!-- Menutup artikel kartu ketiga -->
+          </article>
+        <!-- Menutup kolom ketiga -->
+        </div>
+
+      <!-- Menutup baris grid row -->
+      </div>
+    <!-- Menutup container bagian layanan -->
+    </div>
+  <!-- Menutup section layanan -->
+  </section>
+<!-- Menutup tag main utama -->
+</main>
+
+ <!-- Membuka elemen footer (kaki halaman) dengan warna gelap dan border atas tipis transparan -->
+ <footer class="footer mt-auto py-4 text-center" style="background-color: #0a1628; border-top: 1px solid rgba(255,255,255,0.05);">
+  <!-- Container dengan susunan flexbox vertikal (kolom), rata tengah, jarak antar elemen (gap-3) -->
+  <div class="container d-flex flex-column align-items-center gap-3">
+     
+    <!-- Baris flexbox horizontal untuk menyejajarkan logo mini dan teks nama toko di footer -->
+    <div class="d-flex align-items-center gap-2">
+      <!-- Kotak pembungkus kecil ukuran 24px melengkung untuk menaruh miniatur foto mobil -->
+      <div class="rounded bg-info p-0 overflow-hidden d-flex align-items-center justify-content-center" style="width: 24px; height: 24px;">
+        <!-- Memanggil gambar foto mobil untuk miniatur logo di footer -->
+        <img src="foto/foto mobil.jpg" alt="Logo Mobil" class="w-100 h-100 object-fit-cover">
+      <!-- Menutup kotak miniatur logo -->
+      </div>
+      <!-- Teks brand Tom Carwash warna putih tebal di area footer -->
+      <span class="text-white fw-bold">Tom Carwash</span>
+    <!-- Menutup baris logo dan teks brand -->
+    </div>
+     
+    <!-- Teks hak cipta / copyright tahun 2026 berukuran kecil dengan warna putih pudar -->
+    <p class="mb-0 small text-white-50">© 2026 Tom Carwash. All rights reserved.</p>
+     
+  <!-- Menutup container footer -->
+  </div>
+<!-- Menutup tag footer -->
+</footer>
+  <!-- Memanggil file JS Bootstrap Bundle via CDN untuk mengaktifkan fungsi drop-down/collapse menu responsive -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Menghubungkan library ikon Lucide via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <!-- Menghubungkan file javascript lokal custom (script.js) -->
+  <script src="script.js"></script>
+<!-- Menutup tag body -->
+</body>
+<!-- Menutup tag html dokumen utama -->
+</html>

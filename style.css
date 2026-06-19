@@ -1,0 +1,64 @@
+/* Struktur Dasar HTML5 */
+/* Komentar judul bawaan untuk menandai bagian awal struktur dasar HTML5 */
+/* Struktur Dasar HTML5 */
+/* Komentar judul duplikat bawaan dari file asli */
+html {
+  /* Mengaktifkan efek gulir (scroll) yang halus saat berpindah antar-anchor/halaman */
+  scroll-behavior: smooth;
+} /* Menutup deklarasi selector html */
+
+body {
+  /* Mengatur font utama halaman menggunakan 'Outfit', dengan fallback sans-serif jika belum terlempar */
+  font-family: 'Outfit', sans-serif;
+  /* Menentukan warna latar belakang utama halaman dengan warna biru gelap pekat */
+  background-color: #0a1628;
+  /* Mengatur warna default seluruh teks di dalam body menjadi putih bersih */
+  color: #ffffff;
+} /* Menutup deklarasi selector body */
+
+/* Kustomisasi Tema Premium */
+/* Komentar judul bawaan untuk menandai bagian style visual tema premium */
+.gradient-hero {
+  /* Membuat latar belakang gradasi linear miring 135 derajat dari biru gelap ke biru yang lebih terang */
+  background: linear-gradient(135deg, #0a1628 0%, #1a2d50 40%, #0d3b66 100%);
+} /* Menutup deklarasi class .gradient-hero */
+
+.card-hover {
+  /* Mengatur durasi dan tipe transisi untuk semua perubahan properti agar berjalan mulus selama 0.3 detik */
+  transition: all 0.3s ease;
+  /* Menentukan warna latar belakang kartu menggunakan warna biru gelap pekat */
+  background-color: #0a1628;
+  /* Memberikan border tipis transparan berwarna putih sebesar 5% di sekeliling kartu */
+  border: 1px solid rgba(255, 255, 255, 0.05);
+} /* Menutup deklarasi class .card-hover */
+
+.card-hover:hover {
+  /* Menggeser posisi kartu ke atas sebesar 8px saat kursor mouse berada di atas elemen (hover) */
+  transform: translateY(-8px);
+  /* Memberikan efek bayangan lembut berwarna biru cerah di bawah kartu saat di-hover */
+  box-shadow: 0 20px 60px rgba(56, 182, 255, 0.2);
+  /* Mengubah warna border menjadi biru cerah transparan 30% saat kartu di-hover */
+  border-color: rgba(56, 182, 255, 0.3);
+} /* Menutup deklarasi class pseudo-class .card-hover:hover */
+
+/* Dekorasi Gelembung Efek Air */
+/* Komentar judul bawaan untuk menandai bagian animasi efek gelembung air */
+@keyframes float {
+  /* Mengatur posisi awal (0%) dan akhir (100%) animasi berada di titik koordinat semula */
+  0%, 100% { transform: translateY(0); }
+  /* Mengatur posisi pertengahan (50%) animasi agar elemen bergeser ke atas sejauh 15px */
+  50% { transform: translateY(-15px); }
+} /* Menutup deklarasi keyframes bernama float */
+
+.bubble {
+  /* Mengatur posisi elemen menjadi absolut agar bebas ditempatkan di mana saja di dalam kontainer parent */
+  position: absolute;
+  /* Mengubah bentuk kotak elemen menjadi lingkaran sempurna (50%) berbentuk gelembung */
+  border-radius: 50%;
+  /* Memberikan warna latar gelembung biru cerah yang sangat transparan (hanya 6%) */
+  background: rgba(56, 182, 255, 0.06);
+  /* Menerapkan animasi 'float' berdurasi 6 detik dengan transisi smooth dan berulang selamanya */
+  animation: float 6s ease-in-out infinite;
+  /* Membuat elemen gelembung tidak merespon klik mouse agar tidak mengganggu interaksi user */
+  pointer-events: none;
+} /* Menutup deklarasi class .bubble */

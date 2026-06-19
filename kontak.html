@@ -1,0 +1,234 @@
+<!-- Menentukan tipe dokumen sebagai standar HTML5 -->
+<!DOCTYPE html>
+<!-- Membuka tag HTML dengan pengaturan bahasa Indonesia dan kelas tinggi penuh (100%) -->
+<html lang="id" class="h-100">
+<!-- Bagian head untuk menyimpan segala metadata, judul, dan link eksternal halaman -->
+<head>
+  <!-- Menetapkan pengodean karakter internasional UTF-8 agar teks tampil dengan benar -->
+  <meta charset="UTF-8">
+  <!-- Mengatur skala tampilan agar website responsif dan pas di berbagai ukuran layar gadget -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Judul dari halaman web yang akan muncul di bagian atas tab browser -->
+  <title>Tom Carwash - Kontak HTML5</title>
+  <!-- Menghubungkan berkas stylesheet CSS dari Bootstrap versi 5.3.3 lewat CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Menghubungkan jenis huruf (font) 'Outfit' yang diambil dari layanan Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Menghubungkan berkas CSS kustom buatan sendiri bernama style.css -->
+  <link rel="stylesheet" href="style.css">
+<!-- Menutup bagian elemen head -->
+</head>
+<!-- Membuka elemen body dengan pengaturan layout flex vertikal, tinggi penuh, jarak atas 100px, dan warna latar gelap -->
+<body class="d-flex flex-column h-100" style="padding-top: 100px; background-color: #0d1b2e;">
+
+  <!-- Membuka elemen struktur paling atas atau header -->
+  <header>
+    <!-- Navigasi bar pertama (duplikat/berisi ikon) yang melayang di atas, berlatar transparan blur, dan bergaris bawah tipis -->
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top py-3" style="background-color: rgba(10, 22, 40, 0.85); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.05);">
+      <!-- Kontainer di dalam navigasi untuk menyeimbangkan posisi konten agar di tengah -->
+      <div class="container">
+        <!-- Area merek/logo navigasi pertama yang mengarah kembali ke beranda -->
+        <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+          <!-- Kotak pembungkus ikon berukuran 40x40 piksel dengan latar berwarna biru muda -->
+          <div class="d-flex align-items-center justify-content-center rounded-3" style="width: 40px; height: 40px; background-color: #38b6ff;">
+            <!-- Memanggil ikon tetesan air (droplets) berwarna gelap dari library Lucide -->
+            <i data-lucide="droplets" style="color: #0a1628; width: 20px; height: 20px;"></i>
+          <!-- Menutup kotak pembungkus ikon -->
+          </div>
+          <!-- Nama brand yang tampil di samping ikon -->
+          <span>Tom Carwash</span>
+        <!-- Menutup tautan merek navigasi pertama -->
+        </a>
+        <!-- Wadah menu navigasi pertama yang dapat menyusut/sembunyi di layar kecil -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <!-- Daftar tautan menu navigasi pertama yang digeser ke kanan otomatis dengan teks rata tengah -->
+          <ul class="navbar-nav ms-auto gap-3 text-center align-items-center">
+            <!-- Pilihan menu menuju halaman Beranda -->
+            <li><a class="nav-link text-white-50" href="index.html">Beranda</a></li>
+            <!-- Pilihan menu menuju halaman Layanan -->
+            <li><a class="nav-link text-white-50" href="layanan.html">Layanan</a></li>
+            <!-- Pilihan menu menuju halaman Harga -->
+            <li><a class="nav-link text-white-50" href="harga.html">Harga</a></li>
+            <!-- Pilihan menu aktif (sedang dibuka) bertuliskan "Contak" dengan cetak semi-tebal -->
+            <li><a class="nav-link text-white fw-semibold active" aria-current="page" href="kontak.html">Contak</a></li>
+          <!-- Menutup daftar tautan menu navigasi pertama -->
+          </ul>
+        <!-- Menutup wadah menu collapse pertama -->
+        </div>
+      <!-- Menutup kontainer di dalam navigasi pertama -->
+      </div>
+    <!-- Menutup komponen navigasi bar pertama -->
+    </nav>
+  <!-- Menutup tag pembuka header secara tidak sengaja terbalik, lalu membuka navigasi kedua -->
+  /<header>
+  <!-- Navigasi bar kedua (utama/menggunakan logo gambar) dengan spesifikasi desain melayang dan blur yang sama -->
+  <nav class="navbar navbar-expand-md navbar-dark fixed-top py-3" style="background-color: rgba(10, 22, 40, 0.85); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.05);">
+    <!-- Kontainer navigasi kedua untuk menjaga kerapian posisi konten di tengah layar -->
+    <div class="container">
+      <!-- Area merek/logo navigasi kedua yang mengarah ke halaman beranda -->
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <!-- Kotak pembungkus gambar logo berukuran 40x40 piksel dengan sudut melingkar -->
+        <div class="d-flex align-items-center justify-content-center rounded-3 overflow-hidden" style="width: 40px; height: 40px;">
+          <!-- Berkas gambar logo mobil yang disesuaikan secara penuh mengikuti area kotaknya -->
+          <img src="foto/foto mobil.jpg" alt="Logo Tom Carwash" class="w-100 h-100 object-fit-cover">
+        <!-- Menutup kotak pembungkus gambar logo -->
+        </div>
+        <!-- Teks nama brand perusahaan -->
+        <span>Tom Carwash</span>
+      <!-- Menutup tautan merek navigasi kedua -->
+      </a>
+      <!-- Tombol hamburger menu yang muncul menggantikan navigasi penuh saat diakses lewat layar handphone -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <!-- Simbol ikon tiga garis bawaan dari Bootstrap -->
+        <span class="navbar-toggler-icon"></span>
+      <!-- Menutup tombol hamburger menu -->
+      </button>
+      <!-- Wadah menu navigasi kedua yang bisa memanjang atau menyusut otomatis sesuai ukuran perangkat -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <!-- Daftar pilihan menu navigasi utama rata tengah yang digeser ke posisi kanan layar -->
+        <ul class="navbar-nav ms-auto gap-3 text-center align-items-center">
+          <!-- Item menu biasa untuk melompat ke halaman Beranda -->
+          <li class="nav-item"><a class="nav-link text-white-50" href="index.html">Beranda</a></li>
+          <!-- Item menu biasa untuk melompat ke halaman Layanan -->
+          <li class="nav-item"><a class="nav-link text-white-50" href="layanan.html">Layanan</a></li>
+          <!-- Item menu biasa untuk melompat ke halaman Harga -->
+          <li class="nav-item"><a class="nav-link text-white-50" href="harga.html">Harga</a></li>
+          <!-- Item menu penanda halaman aktif saat ini yang bertuliskan "Kontak" dengan format semi-tebal -->
+          <li class="nav-item"><a class="nav-link text-white fw-semibold active" aria-current="page" href="kontak.html">Kontak</a></li>
+          <!-- Item menu tambahan berupa tombol aksi yang diberi jarak kiri pada layar ukuran medium ke atas -->
+          <li class="nav-item ms-md-2">
+            <!-- Tombol bersudut kapsul warna biru muda terang untuk melakukan pendaftaran/booking langsung -->
+            <a class="btn rounded-pill fw-bold px-4" href="kontak.html" style="background-color: #38b6ff; color: #0a1628;">Booking Sekarang</a>
+          <!-- Menutup item menu tombol booking -->
+          </li>
+        <!-- Menutup daftar pilihan menu navigasi utama -->
+        </ul>
+      <!-- Menutup wadah menu collapse kedua -->
+      </div>
+    <!-- Menutup kontainer di dalam navigasi kedua -->
+    </div>
+  <!-- Menutup komponen navigasi bar kedua -->
+  </nav>
+<!-- Menutup blok struktur header secara utuh -->
+</header>
+
+  <!-- Area pembungkus utama konten halaman yang dikonfigurasi tahan-kerut pada layout flexbox -->
+  <main class="flex-shrink-0">
+  <!-- Pembagian bagian (seksi) yang memberikan jarak spasi padding vertikal di sekitar konten kartu -->
+  <section class="py-5">
+    <!-- Kontainer layout untuk menyeimbangkan lebar konten agar simetris di tengah halaman -->
+    <div class="container">
+      <!-- Wadah teks judul halaman dengan teks posisi tengah dan margin bawah -->
+      <div class="text-center mb-5">
+        <!-- Judul utama halaman berupa ajakan hubungi dengan ukuran teks besar nan tebal -->
+        <h2 class="display-6 fw-bold mb-2">Hubungi Kami</h2>
+        <!-- Sub-judul penjelas berwarna putih dengan tingkat transparansi 50% -->
+        <p class="text-white-50">Booking sekarang atau kunjungi lokasi kami</p>
+      <!-- Menutup wadah teks judul halaman -->
+      </div>
+      <!-- Baris sistem grid Bootstrap dengan jarak berkartu dan perataan konten secara tengah otomatis -->
+      <div class="row g-4 text-center justify-content-center">
+        
+        <!-- Kolom grid kartu pertama dengan ukuran lebar sepertiga layar pada monitor komputer (medium ke atas) -->
+        <div class="col-md-4">
+          <!-- Kartu kontak berlatar gelap, memiliki efek hover, padding dalam, sudut melingkar, dan tinggi seragam -->
+          <div class="card card-hover p-4 rounded-4 h-100 text-white">
+            <!-- Lingkaran/kotak penampung gambar ikon dengan batas garis tipis transparan biru muda -->
+            <div class="d-flex align-items-center justify-content-center rounded-3 mx-auto mb-3 overflow-hidden" style="width: 55px; height: 55px; border: 1px solid rgba(56,182,255,0.3);">
+              <!-- Menampilkan berkas gambar ikon WhatsApp bertema layar hitam secara proporsional penuh -->
+              <img src="foto/wa layar hitam.jpg" alt="Ikon Telepon" class="w-100 h-100 object-fit-cover">
+            <!-- Menutup kotak penampung gambar ikon kartu pertama -->
+            </div>
+            <!-- Judul jenis informasi kontak berupa nomor telepon / WhatsApp -->
+            <h3 class="h6 fw-bold mb-2">Telepon / WhatsApp</h3>
+            <!-- Teks kecil transparan berisi tautan aktif yang bisa diklik untuk langsung menelepon nomor tujuan -->
+            <p class="text-white-50 small mb-0"><a href="tel:082160310077" class="text-decoration-none text-white-50">082160310077</a></p>
+          <!-- Menutup komponen kartu informasi kontak pertama -->
+          </div>
+        <!-- Menutup kolom grid kartu pertama -->
+        </div>
+
+        <!-- Kolom grid kartu kedua dengan ukuran lebar sepertiga layar untuk informasi alamat -->
+        <div class="col-md-4">
+          <!-- Komponen kartu informasi alamat dengan karakteristik visual kustom yang sama -->
+          <div class="card card-hover p-4 rounded-4 h-100 text-white">
+            <!-- Kotak pembungkus gambar ikon map dengan tepian garis transparan biru muda -->
+            <div class="d-flex align-items-center justify-content-center rounded-3 mx-auto mb-3 overflow-hidden" style="width: 55px; height: 55px; border: 1px solid rgba(56,182,255,0.3);">
+              <!-- Menampilkan berkas gambar peta (map) berlatar hitam -->
+              <img src="foto/map hitam.png" alt="Ikon Lokasi" class="w-100 h-100 object-fit-cover">
+            <!-- Menutup kotak pembungkus gambar ikon kartu kedua -->
+            </div>
+            <!-- Judul informasi berupa Alamat -->
+            <h3 class="h6 fw-bold mb-2">Alamat</h3>
+            <!-- Tag HTML khusus penulisan alamat fisik dengan teks kecil dan mematikan gaya tulisan miring bawaan -->
+            <address class="text-white-50 small mb-0 font-style-normal">
+              Jln. lkr. Keuniree, Kec. Pidie
+            <!-- Menutup tag penulisan alamat fisik -->
+            </address>
+          <!-- Menutup komponen kartu informasi kontak kedua -->
+          </div>
+        <!-- Menutup kolom grid kartu kedua -->
+        </div>
+
+        <!-- Kolom grid kartu ketiga dengan ukuran lebar sepertiga layar untuk jam operasional -->
+        <div class="col-md-4">
+          <!-- Komponen kartu informasi jadwal dengan karakteristik visual kustom yang sama -->
+          <div class="card card-hover p-4 rounded-4 h-100 text-white">
+            <!-- Kotak pembungkus gambar ikon jam dengan tepian garis transparan biru muda -->
+            <div class="d-flex align-items-center justify-content-center rounded-3 mx-auto mb-3 overflow-hidden" style="width: 55px; height: 55px; border: 1px solid rgba(56,182,255,0.3);">
+              <!-- Menampilkan berkas gambar ikon jam berlatar hitam -->
+              <img src="foto/jam hitam.png" alt="Ikon Jam" class="w-100 h-100 object-fit-cover">
+            <!-- Menutup kotak pembungkus gambar ikon kartu ketiga -->
+            </div>
+            <!-- Judul informasi berupa Jam Operasional -->
+            <h3 class="h6 fw-bold mb-2">Jam Operasional</h3>
+            <!-- Teks kecil transparan mengenai rincian hari kerja dan jam buka serta tutup toko -->
+            <p class="text-white-50 small mb-0">Setiap Hari<br>07:00 - 21:00 WIB</p>
+          <!-- Menutup komponen kartu informasi kontak ketiga -->
+          </div>
+        <!-- Menutup kolom grid kartu ketiga -->
+        </div>
+
+      <!-- Menutup baris susunan sistem grid Bootstrap -->
+      </div>
+    <!-- Menutup kontainer penyeimbang konten seksi -->
+    </div>
+  <!-- Menutup bagian seksi informasi hubungi kami -->
+  </section>
+<!-- Menutup bagian wadah konten utama halaman -->
+</main>
+ <!-- Bagian kaki halaman (footer) dengan margin atas otomatis, padding vertikal 4, teks tengah, dan garis batas atas -->
+ <footer class="footer mt-auto py-4 text-center" style="background-color: #0a1628; border-top: 1px solid rgba(255,255,255,0.05);">
+  <!-- Kontainer di dalam footer menggunakan susunan flex vertikal ke bawah, memosisikan konten di tengah, dan memberi jarak -->
+  <div class="container d-flex flex-column align-items-center gap-3">
+    
+    <!-- Wadah flexbox horizontal yang menyatukan logo kecil dengan teks nama perusahaan -->
+    <div class="d-flex align-items-center gap-2">
+      <!-- Wadah gambar logo berukuran kecil 24x24 piksel bercorak melingkar dengan latar warna info -->
+      <div class="rounded bg-info p-0 overflow-hidden d-flex align-items-center justify-content-center" style="width: 24px; height: 24px;">
+        <!-- Berkas gambar mobil mini yang menutup penuh area wadah kecil tersebut -->
+        <img src="foto/foto mobil.jpg" alt="Logo Mobil" class="w-100 h-100 object-fit-cover">
+      <!-- Menutup wadah gambar logo kecil footer -->
+      </div>
+      <!-- Teks tulisan nama brand yang berwarna putih pekat dan bercetak tebal -->
+      <span class="text-white fw-bold">Tom Carwash</span>
+    <!-- Menutup wadah kesatuan logo dan nama perusahaan footer -->
+    </div>
+    
+    <!-- Informasi teks hak cipta (copyright) tahun 2026 dengan format huruf kecil dan bernuansa redup transparan -->
+    <p class="mb-0 small text-white-50">© 2026 Tom Carwash. All rights reserved.</p>
+    
+  <!-- Menutup kontainer tata letak di dalam footer -->
+  </div>
+<!-- Menutup blok bagian struktur bawah (footer) website -->
+</footer>
+  <!-- Memasukkan skrip JavaScript Bootstrap via CDN agar fitur interaktif (seperti menu collapse) berfungsi -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Memasukkan skrip pengolah ikon Lucide via CDN untuk membaca atribut data-lucide di dalam kode -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <!-- Memasukkan skrip logika JavaScript kustom eksternal buatan sendiri bernama script.js -->
+  <script src="script.js"></script>
+<!-- Menutup tag pembuka elemen body -->
+</body>
+<!-- Menutup tanda akhir dari seluruh dokumen HTML -->
+</html>
